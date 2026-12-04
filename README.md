@@ -18,7 +18,7 @@ nicht voraus.
 
 ![FORTUNA: zwei schematische Modellchancen in getrennten Ziehungsserien](HALVETH_NETZ_HERO.svg)
 
-**Person: Juri. Projekt: HALVETH.** [Namenszuordnung](IDENTITY.md).
+Bei 100 Ziehungen mit je 20 Prozent Trefferchance erwartest du im Mittel 20 Treffer. Starte die Serie zweimal und vergleiche die beobachteten Trefferzahlen.
 
 ## Das liegt hier als Code vor
 
@@ -72,5 +72,5 @@ Die kopierten Figuren und Daten stammen aus der Scarlet-Quellfassung
 Eine abschließende eigene Projektlizenz ist noch nicht erteilt; Fremdkomponenten
 behalten ihre Bedingungen. Öffentliche Sichtbarkeit allein ist keine freie Lizenz.
 
-Projektleitung: **Juri / HALVETH**. Entwicklung mit KI-Unterstützung.
+Projektleitung: **Juri / HALVETH**. Entwicklung mit KI-Unterstützung. [Namenszuordnung](IDENTITY.md).
 Kontakt: **security@halveth.de**.
