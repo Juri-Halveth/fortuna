@@ -27,4 +27,4 @@ inputs; the character profiles share one local rule engine.
 
 Project lead: Juri / HALVETH. AI-assisted development.
 An overall project licence has not been granted; [component notices](docs/NOTICE.md)
-retain their own terms. Contact: security@halveth.de.
+retain their own terms. Contact: info@halveth.de.
