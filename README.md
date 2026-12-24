@@ -73,4 +73,4 @@ Eine abschließende eigene Projektlizenz ist noch nicht erteilt; Fremdkomponente
 behalten ihre Bedingungen. Öffentliche Sichtbarkeit allein ist keine freie Lizenz.
 
 Projektleitung: **Juri / HALVETH**. Entwicklung mit KI-Unterstützung. [Namenszuordnung](IDENTITY.md).
-Kontakt: **security@halveth.de**.
+Kontakt: **info@halveth.de**.

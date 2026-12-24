@@ -27,4 +27,4 @@ python -c "import http.server, os; os.chdir('docs'); http.server.SimpleHTTPReque
 
 Руководитель: Юри / HALVETH. Разработка с помощью ИИ.
 Общая лицензия проекта ещё не предоставлена; [условия компонентов](docs/NOTICE.md)
-сохраняют силу. Контакт: security@halveth.de.
+сохраняют силу. Контакт: info@halveth.de.
